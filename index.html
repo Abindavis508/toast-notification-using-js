@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snack bar</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/1c0ba14c56.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="bg-pink-200">
+    <div class="text-center pt-50 pl-150 flex gap-10">
+        <button class="bg-white p-2" onclick="showToast(successMsg)">success</button>
+        <button class="bg-white p-2" onclick="showToast(errorMsg)">Error</button>
+        <button class="bg-white p-2" onclick="showToast(invalidMsg)">Invalid</button>
+    </div>
+    <div id="ToastBox" class="flex items-end padding-10 overflow-hidden bottom-14 right-14 absolute flex-col">
+        <div>
+
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+
+</html>
